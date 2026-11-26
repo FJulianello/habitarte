@@ -1,0 +1,93 @@
+LIBRO EDITABLE
+==============
+
+Un libro con hojas que giran, que se puede editar entero desde el navegador:
+agregar, borrar y mover páginas, cambiar textos, fotos, colores y papel.
+Cada libro es UN SOLO ARCHIVO .html (textos y fotos van adentro).
+
+
+ARCHIVOS
+--------
+honduras-editable.html   Ejemplo: Volumen I · Honduras, con los textos y fotos definitivos.
+libro-nuevo.html         Plantilla en blanco para empezar otro libro.
+fuente/                  Lo que arma esos archivos (no hace falta tocarlo).
+
+
+LEER
+----
+Abrir el .html con doble clic. Se pasa de hoja con las flechas de abajo,
+las flechas del teclado o arrastrando la esquina de la hoja.
+
+
+EDITAR
+------
+1. Abrir el .html en Chrome o Edge.
+2. Al final de la dirección agregar:  ?editar
+   (ej.: file:///C:/.../honduras-editable.html?editar) y apretar Enter.
+
+   Izquierda: la lista de páginas.
+     - Clic en una página para elegirla.
+     - Flechas ↑ ↓ para moverla, o arrastrarla en la lista.
+     - Duplicar o borrar con los íconos.
+     - Abajo: elegir un tipo y "+ Agregar".
+   Derecha: "Esta página" (sus textos y fotos) y "El libro" (nombre, logo,
+   colores, papel e intensidad de la textura).
+
+   Tipos de página: Tapa · Portadilla · Texto · Fotos · Frase ·
+   Llamado con enlace · Índice · En blanco · Contratapa.
+
+   MOVER ELEMENTOS EN LA HOJA (diseño libre):
+     Se hace directamente sobre el libro. Al pasar el mouse por un texto o
+     una foto se marca el bloque y aparece el cursor de 4 flechas:
+       - Arrastrarlo para moverlo. Se imanta al centro, a los márgenes,
+         a los bordes y centros de los otros bloques, y a la mitad exacta
+         entre el bloque de arriba y el de abajo (con Alt no se imanta).
+       - Medidas: mientras se mueve (y mientras está elegido) se ve en azul
+         la distancia en mm hasta el bloque de arriba, de abajo y de los
+         costados. La línea punteada es la distancia al borde de la hoja.
+         Los mm son de una hoja A5 (14,8 x 21 cm), la proporción del libro.
+       - Al elegirlo aparecen manijas: la del costado cambia el ancho;
+         en las fotos, la de abajo cambia el alto.
+       - Barrita flotante: tipo de letra, A− / A+ (tamaño del texto) y
+         Centrar. El tipo de letra cambia sólo ese bloque; "Letra original"
+         lo devuelve a la del libro. Hay 13 letras de Google Fonts
+         (clásicas, de palo seco y decorativas); necesitan internet.
+       - Flechas del teclado: ajuste fino (con Mayúscula, más rápido).
+       - Escape o la × de la barrita sueltan el bloque.
+       - Ctrl+Z deshace cualquier movimiento.
+       - "Volver al orden automático" (panel de la derecha) deshace el
+         diseño libre de esa página.
+     Haciendo clic fuera de los bloques (o en las esquinas) la hoja se pasa
+     como siempre. Si después se agrega texto a un bloque, crece hacia abajo.
+
+   Trucos:
+     - Párrafos: dejar una línea en blanco entre uno y otro.
+     - Nota al pie: poner un * en el texto y escribir la explicación en
+       "Nota al pie" (como el mate en Honduras).
+     - Índice: se arma solo con las páginas que tienen
+       "Nombre en el índice" completo.
+     - Ctrl+Z deshace, Ctrl+Shift+Z rehace.
+
+
+GUARDAR (importante)
+--------------------
+- Mientras se edita, todo se guarda solo EN ESE NAVEGADOR.
+- "Descargar libro" (o Ctrl+S) baja un .html nuevo con todos los cambios.
+  ESE es el archivo para publicar, mandar o seguir editando otro día.
+- "Guardar copia (.json)" baja sólo los datos, como respaldo.
+  "Abrir copia (.json)" los vuelve a cargar.
+
+
+EMPEZAR UN LIBRO NUEVO
+----------------------
+Copiar libro-nuevo.html, cambiarle el nombre, abrirlo con ?editar,
+armarlo y "Descargar libro".
+
+
+NOTAS
+-----
+- Las fotos se achican solas al subirlas para que el archivo no pese de más.
+- Las letras (Cormorant y Jost) vienen de Google Fonts: sin internet se ven
+  con una letra parecida.
+- El efecto de hojas usa la librería StPageFlip (licencia MIT).
+- Para regenerar los dos archivos desde fuente/:  node armar.js
